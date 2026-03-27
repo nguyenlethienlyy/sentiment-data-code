@@ -1,0 +1,5 @@
+outs:
+- md5: 05585e8563bca6c96cc47fcf4e3ef9be
+  size: 54
+  hash: md5
+  path: sentiment.csv
