@@ -2,7 +2,7 @@
     remote = dagshub
     autostage = true
 ['remote "dagshub"']
-    url = https://dagshub.com/nguyenlethienlyy/sentiment-dvc-data
+    url = https://dagshub.com/nguyenlethienlyy/sentiment-dvc-data.dvc
     auth = basic
     user = nguyenlethienlyy
     password = b45ecca90caafad986001a19ab0afe75ef5ed3ab
